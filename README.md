@@ -8,10 +8,6 @@ The direction is to make ideas easier to understand by letting people explore th
 
 Early project page (preliminary, concept stage): <https://vanipy.com/utak/>
 
-## Status
-
-Project created. The concept, scope, and first prototype are still to be developed.
-
 ## References
 
 - [Worrydream](https://worrydream.com/)
@@ -22,3 +18,11 @@ Project created. The concept, scope, and first prototype are still to be develop
 ---
 
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
+
+
+## Roadmap
+
+### Status
+
+
+Project created. The concept, scope, and first prototype are still to be developed.
