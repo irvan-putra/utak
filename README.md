@@ -19,7 +19,6 @@ Early project page (preliminary, concept stage): <https://vanipy.com/utak/>
 
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
 
-
 ## Roadmap
 
 ### Status
