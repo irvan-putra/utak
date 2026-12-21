@@ -25,3 +25,5 @@ Built with AI assistance (Instinct and others). Not everything has been reviewed
 
 
 Project created. The concept, scope, and first prototype are still to be developed.
+
+- **The first experiment: one paragraph the reader can change (idea).** One page, one claim, one number the reader moves, using the digest's own inventory at three levels (one essay, the list by year, the count by decade). Tangle vendored, no build step. Background: [Drawing dynamic visualizations](https://vanipy.com/kaji/drawing-dynamic-visualizations/). Nothing built. Tracked as issue #1.
